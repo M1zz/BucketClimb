@@ -8,7 +8,6 @@
 
 *Reach life goals step by step*
 
-<a href="https://apps.apple.com/kr/app/id6755934506"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" height="44" alt="App Store에서 받기"></a>
 &nbsp;&nbsp;<a href="https://m1zz.github.io/BucketClimb/ko/index.html"><img src="https://img.shields.io/badge/소개_페이지-보기-1f6feb?style=for-the-badge" height="44" alt="소개 페이지"></a>
 
 iPhone
@@ -113,7 +112,6 @@ Dream Seeker breaks each goal into small, doable steps and shows you the one to 
 - iOS · Swift · SwiftUI
 - 지원: iPhone
 - 소개 페이지: https://m1zz.github.io/BucketClimb/ko/index.html
-- App Store: https://apps.apple.com/kr/app/id6755934506
 
 ## 개발 노트
 
